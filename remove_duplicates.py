@@ -8,5 +8,3 @@ seen = set()
 for i in user_input:
     if i not in seen:
         result+=i
-        seen.add(i)
-print(f"{result}")

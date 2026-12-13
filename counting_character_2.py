@@ -1,4 +1,4 @@
-word = "banana"
-
-for alphabet in word:
-    print(alphabet, word.count(alphabet))
+word = "kamal"
+unique_characters = set(word)
+for alphabet in unique_characters:
+    print(f"{alphabet} {word.count(alphabet)}")

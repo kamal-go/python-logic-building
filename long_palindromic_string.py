@@ -3,23 +3,14 @@
 
 # Find the longest palindromic substring
 
-text = "llmlllmmmm"       #input("Enter a string: ")
-
+text = input("Enter the string : ").lower()
 longest_palindrome = ""
 
-for start in range(len(text)):  
-    for end in range(start + 1, len(text) + 1):
-        substring = text[start:end]
+for start in range((len(text))):
+    for end in range(start+1, len(text)+1):
+        word = text[start:end]
+        reversed_word = word[::-1]
+        if word == reversed_word and len(word) > len(longest_palindrome):
+            longest_palindrome = word
+print(f"Longest palindrome is {longest_palindrome} and its length is {len(longest_palindrome)}")
 
-        reversed_substring = substring[::-1]
-
-        if substring == reversed_substring:
-
-            if len(substring) > len(longest_palindrome):
-                longest_palindrome = substring
-
-if longest_palindrome:
-    print("Longest palindrome:", longest_palindrome)
-    print("Length:", len(longest_palindrome))
-else:
-    print("No palindrome found.")
